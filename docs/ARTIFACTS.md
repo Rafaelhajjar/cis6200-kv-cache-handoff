@@ -2,9 +2,13 @@
 
 Public code/poster: https://github.com/Rafaelhajjar/cis6200-kv-cache-handoff
 
-Private continuation archive: https://github.com/Rafaelhajjar/cis6200-research/releases/tag/continuation-2026-12-01
+Verified trained lazy-reader resume kit: https://github.com/Rafaelhajjar/cis6200-research/releases/tag/lazy-reader-resume-2026-12-01
 
-**Transfer and remote restore verification are in progress.** The release completion receipt is authoritative; do not treat a partial upload as complete.
+Larger continuation archive: https://github.com/Rafaelhajjar/cis6200-research/releases/tag/continuation-2026-12-01
+
+**The small lazy-reader kit is complete and remote-restore verified:**134 files, including the selected trained weights, optimizer/RNG snapshot, warm240 and guarded train/dev inputs. It does not include the pretrained base models or newer baseline payloads. See `LAZY-RESUME-VERIFIED.json`.
+
+**The larger archive is still transferring.** Its completion receipt is authoritative; do not treat a partial upload as complete. Pretrained base-model files are in that larger archive, or can be downloaded at their original revisions without retraining the saved reader.
 
 The intended archive includes locally available trained lazy/materialized checkpoints, optimizer/RNG-bearing latest states, current run metadata and logs, guarded data and local model files. It preserves trained work so it need not be repeated. Raw experiment data and internal records remain in the owner's private repository; the public repository contains aggregate evidence.
 

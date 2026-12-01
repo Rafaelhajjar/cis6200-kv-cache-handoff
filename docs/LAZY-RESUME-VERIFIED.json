@@ -1,0 +1,21 @@
+{
+  "status": "available_snapshot_uploaded_and_remote_restore_verified_with_declared_missing_payloads",
+  "repository": "https://github.com/Rafaelhajjar/cis6200-research",
+  "release": "https://github.com/Rafaelhajjar/cis6200-research/releases/tag/lazy-reader-resume-2026-12-01",
+  "public_source": "https://github.com/Rafaelhajjar/cis6200-kv-cache-handoff",
+  "manifest_sha256": "41251c682a97a6a2a6b09f0a40ba41ce240491bc526ff8352298fcd699d0865f",
+  "file_count": 134,
+  "raw_bytes": 498409103,
+  "compressed_bytes": 446536106,
+  "archive_parts": 7,
+  "all_available_file_hashes_verified_from_remote": true,
+  "critical_lazy_resume_states": [
+    "research/results/autoresearch/20261129-lazy-accuracy-v1/jobs-v2/lazy_kd/checkpoints/step-000720.pt",
+    "research/results/autoresearch/20261129-lazy-accuracy-v1/jobs-v2/lazy_kd/latest.pt"
+  ],
+  "missing_external_payloads": 352,
+  "missing_payload_bytes": 117730272408,
+  "full_latest_baseline_backup_complete": false,
+  "scientific_jobs_started": 0,
+  "original_research_files_changed": 0
+}
