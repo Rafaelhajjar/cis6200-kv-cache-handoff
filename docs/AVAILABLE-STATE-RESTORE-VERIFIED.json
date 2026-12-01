@@ -1,0 +1,12 @@
+{
+  "status": "actual_remote_parts_downloaded_and_all_available_files_restored_verified",
+  "file_count": 8478,
+  "restored_bytes": 15297442075,
+  "downloaded_parts": 191,
+  "all_file_hashes_match": true,
+  "all_part_hashes_match": true,
+  "restore_location_separate_from_source": true,
+  "temporary_verified_copies_removed_for_space": true,
+  "source_files_deleted": 0,
+  "missing_latest_baseline_payloads": 352
+}

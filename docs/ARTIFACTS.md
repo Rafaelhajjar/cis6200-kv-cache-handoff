@@ -8,9 +8,9 @@ Larger continuation archive: https://github.com/Rafaelhajjar/cis6200-research/re
 
 **The small lazy-reader kit is complete and remote-restore verified:**134 files, including the selected trained weights, optimizer/RNG snapshot, warm240 and guarded train/dev inputs. It does not include the pretrained base models or newer baseline payloads. See `LAZY-RESUME-VERIFIED.json`.
 
-**The larger archive is still transferring.** Its completion receipt is authoritative; do not treat a partial upload as complete. Pretrained base-model files are in that larger archive, or can be downloaded at their original revisions without retraining the saved reader.
+**The larger available-state archive is uploaded and remote-restore verified:** 8,478 files, 15,297,442,075 original bytes, in 191 compressed parts (12,810,543,254 bytes). Every part was downloaded from GitHub and every restored file passed its SHA-256 check. See `AVAILABLE-STATE-VERIFIED.json` and `AVAILABLE-STATE-RESTORE-VERIFIED.json`. Pretrained base-model files are included. The newer baseline payloads listed below remain unavailable.
 
-The intended archive includes locally available trained lazy/materialized checkpoints, optimizer/RNG-bearing latest states, current run metadata and logs, guarded data and local model files. It preserves trained work so it need not be repeated. Raw experiment data and internal records remain in the owner's private repository; the public repository contains aggregate evidence.
+The verified available-state archive includes locally available trained lazy/materialized checkpoints, optimizer/RNG-bearing latest states, current run metadata and logs, guarded data and local model files. It preserves trained work so it need not be repeated. Raw experiment data and internal records remain in the owner's private repository; the public repository contains aggregate evidence.
 
 ## Known availability gap
 

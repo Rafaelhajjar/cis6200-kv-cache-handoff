@@ -12,7 +12,7 @@
     "poster_rebuild_passed": true,
     "pretrained_model_jobs_started": 0
   },
-  "archive_availability": "Small trained-lazy resume kit remote-restore verified (134files); bulk model/data/history archive still transferring; latest baseline tensor gap remains explicit.",
+  "archive_availability": "Trained-lazy resume kit (134 files) and larger available-state archive (8478 files) both uploaded and actual remote-restore verified. Newest baseline tensor gap remains explicit.",
   "files": [
     {
       "path": ".gitignore",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3685,
-      "sha256": "8e035395d46b35d2d9e440e3d62449d2ff8ea45ea2b2e68deff616dd05cb00f3"
+      "bytes": 3814,
+      "sha256": "c63384b582c0242b30d1ff0fb8f55eb2e93f7496b387b0b3ae249f87b9dc94f9"
     },
     {
       "path": "configs/handoff/architecture_boundary_reentry.yaml",
@@ -116,8 +116,18 @@
     },
     {
       "path": "docs/ARTIFACTS.md",
-      "bytes": 2445,
-      "sha256": "33a6ea8ebc6d91f6eab7d09da4558e687c288e197c6bb8963a407cfefc2526ad"
+      "bytes": 2633,
+      "sha256": "c51b63ef89d09066ee78337792fb4c4b44316d8506652b0e382a620580ded89e"
+    },
+    {
+      "path": "docs/AVAILABLE-STATE-RESTORE-VERIFIED.json",
+      "bytes": 415,
+      "sha256": "b9008b90f8c630c991a88e886d6b05a204c420af626dc434c1092d39e609a140"
+    },
+    {
+      "path": "docs/AVAILABLE-STATE-VERIFIED.json",
+      "bytes": 1027,
+      "sha256": "9f0fa804c4a87b21bafe3198d391c28638ba0f0c85a49c9b7a2a458c86c97e37"
     },
     {
       "path": "docs/CONTINUING.md",
@@ -175,6 +185,11 @@
       "sha256": "adcc5a1c416fa93169405b0c7d0459d1c98b47395589be084358a0274db3b47b"
     },
     {
+      "path": "docs/research-question.md",
+      "bytes": 7430,
+      "sha256": "a42e97d6c70aedad470679016e4decde0e4f510f4dda8c9e8517120a78968cf1"
+    },
+    {
       "path": "docs/research/experimental-design.md",
       "bytes": 4378,
       "sha256": "c5b305f198c0135861a0652300084674691dc8f5efbbb24219af11df0f9bfae1"
@@ -186,11 +201,6 @@
     },
     {
       "path": "docs/research/research-question.md",
-      "bytes": 7430,
-      "sha256": "a42e97d6c70aedad470679016e4decde0e4f510f4dda8c9e8517120a78968cf1"
-    },
-    {
-      "path": "docs/research-question.md",
       "bytes": 7430,
       "sha256": "a42e97d6c70aedad470679016e4decde0e4f510f4dda8c9e8517120a78968cf1"
     },
@@ -1371,5 +1381,6 @@
     }
   ],
   "self_exclusion": "This manifest and SHA256SUMS.txt exclude their own recursive hashes.",
-  "verified_priority_resume_kit": "https://github.com/Rafaelhajjar/cis6200-research/releases/tag/lazy-reader-resume-2026-12-01"
+  "verified_priority_resume_kit": "https://github.com/Rafaelhajjar/cis6200-research/releases/tag/lazy-reader-resume-2026-12-01",
+  "verified_available_state_archive": "https://github.com/Rafaelhajjar/cis6200-research/releases/tag/continuation-2026-12-01"
 }
