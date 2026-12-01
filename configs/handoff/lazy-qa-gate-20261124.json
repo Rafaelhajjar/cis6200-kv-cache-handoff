@@ -1,0 +1,44 @@
+{
+  "seed": 620005,
+  "device": "mps",
+  "initial_checkpoint": "results/comparisons/20261124-no-distillation-matched-blocked/checkpoints/routed_lazy_mse.pt",
+  "campaign": "results/qa-gates/20261124-routed-lazy-gold-qa",
+  "architecture": "unchanged RoutedLazyBridge, four source-only hard experts per target KV head, shared K/V route, straight-through memory-measure gradients",
+  "objective": "mean gold-answer-token and EOS cross entropy only; no teacher logits, KL, or cache reconstruction auxiliary",
+  "frozen_models": true,
+  "training": {
+    "max_steps": 200,
+    "learning_rate": 0.0001,
+    "gradient_clip": 1.0,
+    "optimizer": "AdamW, weight_decay=0",
+    "batch_size": 1,
+    "checkpoint_steps": [0, 25, 50, 100, 150, 200],
+    "selection": "lowest mean training-answer CE among checkpoints; changed-fact probes never select a checkpoint",
+    "early_stop": "none; fixed update budget"
+  },
+  "data": {
+    "train_documents": 4,
+    "train_project": "MAPLE",
+    "train_codes": ["62847195", "91536284", "37482916", "85219463"],
+    "swapped_codes": ["69418327", "93274815", "31859642", "87642159"],
+    "fresh_projects": ["CEDAR", "SPRUCE", "WILLOW", "BIRCH"],
+    "fresh_codes": ["48392617", "26713849", "73915482", "19684735"],
+    "document_tokens": 256,
+    "training_questions_identical": true,
+    "final_holdout_used": false,
+    "scope": "quarantined synthetic feasibility panel, no benchmark claim"
+  },
+  "evaluation": {
+    "max_new_tokens": 16,
+    "fit_gate": "all four training answers exact, followed by EOS within the generation budget",
+    "fact_swap_gate": "all four changed-code answers exact, keeping each question and surrounding document fixed",
+    "fresh_panel": "evaluate initialization and selected checkpoint only, never tune or select on it",
+    "controls": ["native A", "native B", "B without document", "different A cache with same question"]
+  },
+  "capture": {
+    "source_caches": "all twelve fixed panel examples, CPU float32",
+    "B_states": "train-0 and its changed-code counterpart at every checkpoint: aligned gold-answer Q, attention readouts/updates/residuals, selected attention arrays, routes, logits and early generated trajectories",
+    "optimizer_and_rng": "latest checkpoint, plus initial RNG and full history",
+    "gradients": "raw global and key/value/router gradient norms every update"
+  }
+}

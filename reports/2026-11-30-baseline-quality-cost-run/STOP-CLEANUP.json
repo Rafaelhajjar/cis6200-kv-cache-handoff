@@ -1,0 +1,25 @@
+{
+  "status": "owned_compute_and_awake_helper_stopped",
+  "utc": "2026-12-01T07:35:00.936675+00:00",
+  "stop_receipt": {
+    "path": "reports/2026-11-30-baseline-quality-cost-run/STOP-RECEIPT.json",
+    "sha256": "f6f4e604334ee4ae17c53098b6e444132f1c6028dfd2992f3393c61bf9c54893"
+  },
+  "active_owned_model_jobs": [],
+  "owned_awake_pid": 73001,
+  "awake_command_verified_before_termination": "caffeinate caffeinate -i -t 128720",
+  "awake_pid_absent_after": true,
+  "serial_chain_session": {
+    "id": 30792,
+    "terminal_exit_code": 1
+  },
+  "postprocessing_session": {
+    "id": 31713,
+    "terminal_exit_code": 1
+  },
+  "part1_and_standalone_B_unstarted": true,
+  "replicas_unstarted": true,
+  "final_release_absent": true,
+  "unrelated_processes_changed": false,
+  "system_settings_changed": false
+}

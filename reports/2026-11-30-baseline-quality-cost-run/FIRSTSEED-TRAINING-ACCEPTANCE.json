@@ -1,0 +1,379 @@
+{
+  "status": "all_firstseed_gradient_runs_accepted",
+  "seed": 62002911,
+  "jobs": [
+    {
+      "job": "train-kv_lingo-s62002911-warm",
+      "family": "kv_lingo",
+      "phase": "warmup",
+      "learning_rate": 0.001,
+      "updates": 240,
+      "scored_answer_EOS_positions": 4228,
+      "unique_questions": 240,
+      "unique_documents": 64,
+      "steps_above_clip1": 194,
+      "training_phase_wall_seconds": 507.69978766690474,
+      "actual_work": {
+        "teacher_prefill_calls": 240,
+        "teacher_continuation_calls": 240,
+        "source_prefill_calls": 237,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 3,
+        "teacher_wall_including_cpu_copy_seconds": 236.91214891779236,
+        "teacher_forward_input_positions": 314637,
+        "source_forward_input_positions": 299194,
+        "source_wall_including_cpu_copy_seconds": 127.90317487088032
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-warm/v1/events.jsonl",
+        "sha256": "a6e5d175a576f439fb201259e64ea8221a04067f1699bbaea8a48e62fb3b7822"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-warm/v1/config.json",
+        "sha256": "f0dda62e31d8be5e3de703b6f924e38d9e383993a35d1ef49498d873d9bf1886"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-warm/v1/summary.json",
+        "sha256": "0205a2404f663f78cde848b33b85f1b61ef790e94a001848b4982a5a2650ebfa"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-kv_lingo-s62002911-warm--v1.json",
+        "sha256": "cac001a2809b191d5b500bde38de69860d714e1132dca6b483b1ba8914bd8834"
+      }
+    },
+    {
+      "job": "train-kv_lingo-s62002911-a",
+      "family": "kv_lingo",
+      "phase": "main",
+      "learning_rate": 0.0003,
+      "updates": 720,
+      "scored_answer_EOS_positions": 13299,
+      "unique_questions": 683,
+      "unique_documents": 256,
+      "steps_above_clip1": 422,
+      "training_phase_wall_seconds": 1591.4506033329526,
+      "actual_work": {
+        "teacher_prefill_calls": 720,
+        "teacher_continuation_calls": 720,
+        "source_prefill_calls": 720,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 0,
+        "teacher_wall_including_cpu_copy_seconds": 726.619945742772,
+        "teacher_forward_input_positions": 957844,
+        "source_forward_input_positions": 919928,
+        "source_wall_including_cpu_copy_seconds": 423.2453212522669
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-a/v1/events.jsonl",
+        "sha256": "0b288284ada82dff3fafef377ca28bbd1bac5ce63b83cdf767b99d8e8065cde2"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-a/v1/config.json",
+        "sha256": "fdf7b19820694510530f05dab5bd836f020de3276f16b73820f4adcb1b06e02c"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-a/v1/summary.json",
+        "sha256": "4808c86b85b507ea8e338a83947146581d12dc5e1ad2373247e6f7bfb0d6a898"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-kv_lingo-s62002911-a--v1.json",
+        "sha256": "8898398f5d5bfcaa298e83cab8eb3bf084f0954df55417a1a0bd0869994c70b2"
+      }
+    },
+    {
+      "job": "train-kv_lingo-s62002911-b",
+      "family": "kv_lingo",
+      "phase": "main",
+      "learning_rate": 0.001,
+      "updates": 720,
+      "scored_answer_EOS_positions": 13299,
+      "unique_questions": 683,
+      "unique_documents": 256,
+      "steps_above_clip1": 395,
+      "training_phase_wall_seconds": 1649.218167083105,
+      "actual_work": {
+        "teacher_prefill_calls": 720,
+        "teacher_continuation_calls": 720,
+        "source_prefill_calls": 720,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 0,
+        "teacher_wall_including_cpu_copy_seconds": 745.1287336708046,
+        "teacher_forward_input_positions": 957844,
+        "source_forward_input_positions": 919928,
+        "source_wall_including_cpu_copy_seconds": 434.32831171527505
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-b/v1/events.jsonl",
+        "sha256": "ac332f8d23d149b1633c5d6b1aef2c846022f1d5ae858891cd19483d7167c6a7"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-b/v1/config.json",
+        "sha256": "1cb56f8c5d7f886fd0d4430171a7974a3ecbd791d86d4bdd90b509e8816827ca"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-kv_lingo-s62002911-b/v1/summary.json",
+        "sha256": "397e67b5d0dff9e08bea662b3794886dee19a9f446e1e05016ad6f306b326998"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-kv_lingo-s62002911-b--v1.json",
+        "sha256": "45289ddd2d59a84db59d7b8dbbec2194b31d5311f1b02dd0c7edb5cea4931afe"
+      }
+    },
+    {
+      "job": "train-dense_qa-s62002911-warm",
+      "family": "dense_qa",
+      "phase": "warmup",
+      "learning_rate": 0.0001,
+      "updates": 240,
+      "scored_answer_EOS_positions": 4228,
+      "unique_questions": 240,
+      "unique_documents": 64,
+      "steps_above_clip1": 236,
+      "training_phase_wall_seconds": 269.34622483397834,
+      "actual_work": {
+        "teacher_prefill_calls": 0,
+        "teacher_continuation_calls": 0,
+        "source_prefill_calls": 237,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 3,
+        "teacher_wall_including_cpu_copy_seconds": 0.0,
+        "teacher_forward_input_positions": 0,
+        "source_forward_input_positions": 299431,
+        "source_wall_including_cpu_copy_seconds": 97.23064407764468
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-warm/v1/events.jsonl",
+        "sha256": "b0542232134b336c9cdb3f08a78828c6ba7433b446294249717c27b0db4e5c0f"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-warm/v1/config.json",
+        "sha256": "dd2827949f8ffebf46256649a17881537618c0d00ea4774b298902abbc97f8c6"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-warm/v1/summary.json",
+        "sha256": "8f6e303c8e3f595e1d57c61f0e9fab5d18b879c93c6ed12db8168bdd2860d182"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-dense_qa-s62002911-warm--v1.json",
+        "sha256": "a9ed8743ef5ad15e8173deb48d83c505c48729cf476e760bfe3ae993455ef4a2"
+      }
+    },
+    {
+      "job": "train-dense_qa-s62002911-a",
+      "family": "dense_qa",
+      "phase": "main",
+      "learning_rate": 3e-05,
+      "updates": 720,
+      "scored_answer_EOS_positions": 13299,
+      "unique_questions": 683,
+      "unique_documents": 256,
+      "steps_above_clip1": 695,
+      "training_phase_wall_seconds": 1659.1109865829349,
+      "actual_work": {
+        "teacher_prefill_calls": 720,
+        "teacher_continuation_calls": 720,
+        "source_prefill_calls": 720,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 0,
+        "teacher_wall_including_cpu_copy_seconds": 742.6682136302115,
+        "teacher_forward_input_positions": 957844,
+        "source_forward_input_positions": 920648,
+        "source_wall_including_cpu_copy_seconds": 359.0521310000913
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-a/v1/events.jsonl",
+        "sha256": "fc47cf718793dc7741489a6ab2eba4da174f5ad047bfe088b51c51c0050eaa1e"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-a/v1/config.json",
+        "sha256": "291d8c6b86bdcbcc4ae696183e2b812336bb42793eae03f4745b224eb26a1de2"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-a/v1/summary.json",
+        "sha256": "1197e8476bb4e46e4643ac6405e2196abbbd5a963521cada86daf7b1d78d8ea9"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-dense_qa-s62002911-a--v1.json",
+        "sha256": "4c5fd54679777c840c4ae80ec6e9d8e77096a1ce9b15f4e85c36a6d6cc43046f"
+      }
+    },
+    {
+      "job": "train-dense_qa-s62002911-b",
+      "family": "dense_qa",
+      "phase": "main",
+      "learning_rate": 0.0001,
+      "updates": 720,
+      "scored_answer_EOS_positions": 13299,
+      "unique_questions": 683,
+      "unique_documents": 256,
+      "steps_above_clip1": 706,
+      "training_phase_wall_seconds": 1601.743610125035,
+      "actual_work": {
+        "teacher_prefill_calls": 720,
+        "teacher_continuation_calls": 720,
+        "source_prefill_calls": 720,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 0,
+        "teacher_wall_including_cpu_copy_seconds": 722.6482678666944,
+        "teacher_forward_input_positions": 957844,
+        "source_forward_input_positions": 920648,
+        "source_wall_including_cpu_copy_seconds": 328.6798075233819
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-b/v1/events.jsonl",
+        "sha256": "fb1605fd0e36ec3ea1587dff19a6d1af8d6302f58255729d8a05848e832d6a44"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-b/v1/config.json",
+        "sha256": "e88a3651fda5e119ea723a24e9e8a66448781c77a5e5484baedd021a8fa33ad2"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-dense_qa-s62002911-b/v1/summary.json",
+        "sha256": "41d99c8e1579a7fd486261f9d7db8fd1b8e6588553cbb7c38512c25252bbfe40"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-dense_qa-s62002911-b--v1.json",
+        "sha256": "e04f37fd78dee9bbd3493df6b34a5265f77914147d44b5609d8fce2562704c43"
+      }
+    },
+    {
+      "job": "train-cachelink-s62002911-warm",
+      "family": "cachelink",
+      "phase": "warmup",
+      "learning_rate": 0.0001,
+      "updates": 240,
+      "scored_answer_EOS_positions": 4228,
+      "unique_questions": 240,
+      "unique_documents": 64,
+      "steps_above_clip1": 233,
+      "training_phase_wall_seconds": 945.1123500830727,
+      "actual_work": {
+        "teacher_prefill_calls": 0,
+        "teacher_continuation_calls": 0,
+        "source_prefill_calls": 237,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 3,
+        "teacher_wall_including_cpu_copy_seconds": 0.0,
+        "teacher_forward_input_positions": 0,
+        "source_forward_input_positions": 299431,
+        "source_wall_including_cpu_copy_seconds": 266.5846905398648
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-warm/v1/events.jsonl",
+        "sha256": "431ba263122de7e2f82c299989259a1a45aadb2f46394ee1eb5d3e86a1f26a8e"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-warm/v1/config.json",
+        "sha256": "0665780b2da194da2bb024faef388f3a58b5e66467b88c159abb539a74b45af9"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-warm/v1/summary.json",
+        "sha256": "e3fdfa8f3b553ae8e35ee55a7634925c6e5b35ff759028e755bd72362b469e49"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-cachelink-s62002911-warm--v1.json",
+        "sha256": "e42c6bb6cd74e574aa5fff551da10081d70d814af5c465d900eaf5296ddb1470"
+      }
+    },
+    {
+      "job": "train-cachelink-s62002911-a",
+      "family": "cachelink",
+      "phase": "main",
+      "learning_rate": 3e-05,
+      "updates": 720,
+      "scored_answer_EOS_positions": 13299,
+      "unique_questions": 683,
+      "unique_documents": 256,
+      "steps_above_clip1": 676,
+      "training_phase_wall_seconds": 2590.000788165955,
+      "actual_work": {
+        "teacher_prefill_calls": 720,
+        "teacher_continuation_calls": 720,
+        "source_prefill_calls": 720,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 0,
+        "teacher_wall_including_cpu_copy_seconds": 758.7103394517908,
+        "teacher_forward_input_positions": 957844,
+        "source_forward_input_positions": 920648,
+        "source_wall_including_cpu_copy_seconds": 362.07396796438843
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-a/v1/events.jsonl",
+        "sha256": "7c864ef0081409c035f555fb066ca6ce9cb9d97fe65a0a4fd0285b62c133ff12"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-a/v1/config.json",
+        "sha256": "88e0930de1f44a1ea94a67ccd93a458bb13fde0d2b7d32a6b3af77b616a8dc0d"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-a/v1/summary.json",
+        "sha256": "3a3a852982c24bcf858c2d96b020afd374444e3e3cf37d04eeb09f16d3f136bc"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-cachelink-s62002911-a--v1.json",
+        "sha256": "c33ec0ee1661c8c3a7f90dc8faf3369801a8a2971a2b4bfbdc689858ac052f7b"
+      }
+    },
+    {
+      "job": "train-cachelink-s62002911-b",
+      "family": "cachelink",
+      "phase": "main",
+      "learning_rate": 0.0001,
+      "updates": 720,
+      "scored_answer_EOS_positions": 13299,
+      "unique_questions": 683,
+      "unique_documents": 256,
+      "steps_above_clip1": 682,
+      "training_phase_wall_seconds": 2534.7965994160622,
+      "actual_work": {
+        "teacher_prefill_calls": 720,
+        "teacher_continuation_calls": 720,
+        "source_prefill_calls": 720,
+        "teacher_cache_hit": 0,
+        "source_cache_hit": 0,
+        "teacher_wall_including_cpu_copy_seconds": 747.9256886561634,
+        "teacher_forward_input_positions": 957844,
+        "source_forward_input_positions": 920648,
+        "source_wall_including_cpu_copy_seconds": 346.16684547939803
+      },
+      "events": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-b/v1/events.jsonl",
+        "sha256": "84b436b75f4631cfe49b32f06822825d87b32aae46881915d8599c83ee65dadc"
+      },
+      "config": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-b/v1/config.json",
+        "sha256": "209d7c48c5365a1dd3aa7b7175062df5b17b06c07e9a460fc361fa708d72fd2c"
+      },
+      "summary": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/train-cachelink-s62002911-b/v1/summary.json",
+        "sha256": "5272f2e0f39a3c5993a066efcb608078204584500b8bd4efd9488ba7d4b07976"
+      },
+      "parent": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/train-cachelink-s62002911-b--v1.json",
+        "sha256": "1ad25f0ec79ee407468679ebfb22eef084c9c02f500cc2f2b42201da5c60f141"
+      }
+    }
+  ],
+  "family_totals": {
+    "kv_lingo": {
+      "updates": 1680,
+      "scored_positions_with_repetition": 30826
+    },
+    "dense_qa": {
+      "updates": 1680,
+      "scored_positions_with_repetition": 30826
+    },
+    "cachelink": {
+      "updates": 1680,
+      "scored_positions_with_repetition": 30826
+    }
+  },
+  "retained_selected_SGD_updates": 5040,
+  "discarded_mechanical_optimizer_updates_separate": 5,
+  "source_question_order_identical_within_phase_across_families_and_main_rates": true,
+  "all_step_loss_gradient_diagnostics_finite": true,
+  "language_models_frozen_and_unchanged": true,
+  "new_lazy_updates": 0,
+  "sealed_test_opened": false,
+  "interpretation": "Same sampled QA order/scored positions, method-specific objectives/coordinates/capacity/source-token boundaries and actual compute differ; full search work retained even when a shorter checkpoint is selected"
+}

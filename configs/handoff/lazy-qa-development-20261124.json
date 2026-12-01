@@ -1,0 +1,26 @@
+{
+  "seed": 620004,
+  "device": "mps",
+  "campaign": "results/evaluations/20261124-lazy-qa-development",
+  "qa_gate": "results/qa-gates/20261124-routed-lazy-gold-qa",
+  "checkpoint": "results/qa-gates/20261124-routed-lazy-gold-qa/checkpoints/step-000200.pt",
+  "checkpoint_sha256": "abfbe00e76b6fc8f9943449b9cb55484b283fe7a03c0e12077ecc012df043d47",
+  "checkpoint_step": 200,
+  "model_revisions": {
+    "source": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "target": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+  },
+  "evaluation_manifest": "results/comparisons/20261104-initial-baselines-calibration6144/evaluation-examples.jsonl",
+  "expected_examples": 98,
+  "max_new_tokens": 64,
+  "timing_repetitions": 2,
+  "evaluation_updates": 0,
+  "final_holdout_used": false,
+  "captures": "First exact and non-exact synthetic case at each of 256/2048/4096; first natural F1>=0.5 and F1<0.5, descriptive overlap labels only; at most eight captures; capture overhead excluded from timing",
+  "capture_reference_token_limit": 24,
+  "parity_guard": {
+    "mean_kl": 1e-05,
+    "max_logit_error": 0.03
+  },
+  "interpretation": "Frozen checkpoint generalization after four synthetic gold-QA fitting examples, not a fair architecture ranking against cache-MSE-only baselines; repeated development set, not pristine final holdout"
+}

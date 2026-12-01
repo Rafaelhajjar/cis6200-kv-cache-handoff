@@ -1,0 +1,39 @@
+{
+  "seed": 620028,
+  "device": "mps",
+  "root": "results/autoresearch/20261128-qa-interface",
+  "synthetic_manifest": "results/autoresearch/20261128-qa-interface/data/synthetic.jsonl",
+  "natural_manifest": "results/autoresearch/20261128-qa-interface/data/natural.jsonl",
+  "initial_lazy": "results/comparisons/20261124-no-distillation-matched-blocked/checkpoints/routed_lazy_mse.pt",
+  "initial_dense": "results/comparisons/20261124-no-distillation-matched-blocked/checkpoints/dense_mse.pt",
+  "training": {
+    "steps": 720,
+    "learning_rate": 0.0001,
+    "gradient_clip": 1.0,
+    "weight_decay": 0.0,
+    "checkpoint_every": 120,
+    "cpu_cache_bytes": 536870912,
+    "max_wall_seconds": 7200,
+    "primary_checkpoint": "fixed final update; same update count across compared arms",
+    "secondary_checkpoint": "lowest common balanced validation gold-answer CE"
+  },
+  "evaluation": {
+    "max_new_tokens": 64,
+    "capture_per_length": 1
+  },
+  "contract": {
+    "frozen_language_models": true,
+    "distillation": false,
+    "final_holdout_access": false,
+    "local_only": true,
+    "arm_pairing": "same latent document order and gold tokens per update; length rotates across epochs in mixed arm",
+    "cost": "equal answer updates; context compute and parameter counts reported, not matched"
+  },
+  "router_gradient_estimator": {
+    "version": "inactive_relative_cap_zero_v1",
+    "inactive_relative_score_cap": 0.0,
+    "scope": "Hard forward and inference unchanged; new biased straight-through router surrogate only",
+    "global_gradient_clip_unchanged": true,
+    "comparison": "Same initial MSE, mixed data order,720updates,AdamW and globalclip1 as corev1; separate from group clipping"
+  }
+}

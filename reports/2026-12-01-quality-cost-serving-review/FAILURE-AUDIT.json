@@ -1,0 +1,520 @@
+{
+  "status": "independent_actual_matrix_rejected_incomplete_resource_failure",
+  "reviewer": "cost-protocol-review-20261201",
+  "scope": "Failed firstseed part0 only; no accepted cost matrix or performance ranking",
+  "inputs": {
+    "configuration": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/config.json",
+      "sha256": "926af24385b72b97f6e6535e52b25ad8f1c8755cd8108c79702da07f9921dc71"
+    },
+    "parent_receipt": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/jobs/cost-firstseed-part0--v1.json",
+      "sha256": "479cc2a0c0c0e972ac268b11f6fd737e92ee49689f540dd2ae996ffbd900737b"
+    },
+    "failure": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/FAILED.json",
+      "sha256": "399cde4cf9d69289239c291ba3331cec75a836bb628615159205f232a02a3a4d"
+    },
+    "protocol": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/COST-PROTOCOL-V3.json",
+      "sha256": "04ade96c0c3a625cd4babaf5f209a33817681f8b3a6ee94fbdb3733435bbfa22"
+    },
+    "participant_manifest": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/FIRSTSEED-PARTICIPANTS.json",
+      "sha256": "2647e2dc452d0824bf98ef9f710fb587a56c66d29925b86b9410ba2ee9c4ea5b"
+    },
+    "generations": {
+      "kv_lingo-s62002911-a@600": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-kv_lingo-s62002911-a-step600/v1/generation.json",
+        "sha256": "3dda9771e6491f54e958c58ba6acc87250b19c6317893d8c1cf74e5abe4411fb"
+      },
+      "dense_qa-s62002911-a@600": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-dense_qa-s62002911-a-step600/v1/generation.json",
+        "sha256": "5b5d5794e03e08cd7067a87de04e043332614b07d7d666d00b0a41a93421e94f"
+      },
+      "cachelink-s62002911-a@960": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-cachelink-s62002911-a-step960/v1/generation.json",
+        "sha256": "fc2d4abc550567ded425304067138faef11c21bc59ab6a622ae456984ef0043c"
+      },
+      "cfm2@0": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-cfm2-step0/v1/generation.json",
+        "sha256": "f8a01b9e612bae8833b8f9e506f7284b58b312886a63abcb92d2a25b5f56ae4b"
+      },
+      "cfm8@0": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-cfm8-step0/v1/generation.json",
+        "sha256": "eed3e6aaa2be89f97b9526b9a4ad98c763adf9a01f415b7f1e0d322068cb8a8d"
+      },
+      "cachebridge2@0": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-cachebridge2-step0/v1/generation.json",
+        "sha256": "b613f05e19029c3727747e6f3c08b86de0b1cc9753bec9f7e391060df7fe81b1"
+      },
+      "cachebridge8@0": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/generate-cachebridge8-step0/v1/generation.json",
+        "sha256": "69db202ee023adb5ca2d3d030455be833d6e00b7bde19aa3f54563fef9c9963d"
+      },
+      "lazy_kd@720": {
+        "path": "results/autoresearch/20261129-lazy-accuracy-v1/jobs-v2/lazy_kd/attempts/lazy_kd-g720/generation-lazy_kd.json",
+        "sha256": "4bd345314ee0016e02235e1a2473abf1015e5bb46902c77d24172a19b8ac510b"
+      },
+      "lazy_gold@720": {
+        "path": "results/autoresearch/20261129-lazy-accuracy-v1/jobs-v2/lazy_gold/attempts/lazy_gold-g720/generation-lazy_gold.json",
+        "sha256": "70f84e095a4b4d22c738a8733418cb35af6eb9976b0d86118fbf429b05a46091"
+      },
+      "native_A@0": {
+        "path": "results/autoresearch/20261129-lazy-accuracy-v1/jobs-v2/baseline/attempts/native-baselines/generation-native_A.json",
+        "sha256": "4717b4b4c56e4de5109b7099cd8cc5a9477e0dddfbe33b42d37df49dfeba5f85"
+      },
+      "native_B@0": {
+        "path": "results/autoresearch/20261129-lazy-accuracy-v1/jobs-v2/baseline/attempts/native-baselines/generation-native_B.json",
+        "sha256": "fdb6b8941ec716f19bf18363dbe8423ddf54d9cc0ad054521919a5883f4f4609"
+      }
+    }
+  },
+  "coverage": {
+    "planned_full_matrix_blocks": 128,
+    "planned_this_part_blocks": 64,
+    "observed_unique_this_part_blocks": 64,
+    "saved_attempts": 68,
+    "environment_valid_blocks": 63,
+    "invalid_attempts": 5,
+    "valid_controlled_blocks": 32,
+    "valid_natural_blocks": 31,
+    "complete_question_measurements_checked": 4312,
+    "controlled_question_measurements_checked": 2640,
+    "natural_question_measurements_checked": 1672,
+    "environment_trace_observations_checked": 35043,
+    "standalone_B_blocks": 0
+  },
+  "checks": {
+    "whole_paired_attempt_shape": true,
+    "independent_environment_flag_recomputation": true,
+    "L_minus_1_counts_and_finite_intervals": true,
+    "forced_full_vocabulary_decision_counts": true,
+    "exact_natural_token_text_matches_saved_quality": true,
+    "ordinary_A_raw_unavailability_and_A_B_residency": true,
+    "failure_frozen_integrity_proof": true
+  },
+  "invalid_incidents": [
+    {
+      "block": 80,
+      "retry": 0,
+      "document_id": "nlzegtaw",
+      "mode": "natural",
+      "reasons": [
+        "swap_growth_above256MiB"
+      ],
+      "maximum_observed_swap_growth_bytes": 464718397,
+      "maximum_observed_swap_growth_MiB": 443.1899995803833,
+      "maximum_observed_pressure": 2,
+      "minimum_observed_internal_free_bytes": 19363287040,
+      "trace_samples": 514,
+      "start_utc": "2026-12-01T06:48:04.330134+00:00",
+      "end_utc": "2026-12-01T06:50:08.600325+00:00",
+      "artifact": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/080-retry0.json",
+        "sha256": "7e1351909e9aa38addc9704ee81b72929bd59ab432ecd47210f32eb8b839c622"
+      }
+    },
+    {
+      "block": 90,
+      "retry": 0,
+      "document_id": "sggeajci",
+      "mode": "natural",
+      "reasons": [
+        "swap_growth_above256MiB"
+      ],
+      "maximum_observed_swap_growth_bytes": 403638845,
+      "maximum_observed_swap_growth_MiB": 384.9399995803833,
+      "maximum_observed_pressure": 2,
+      "minimum_observed_internal_free_bytes": 19570872320,
+      "trace_samples": 445,
+      "start_utc": "2026-12-01T07:09:42.059168+00:00",
+      "end_utc": "2026-12-01T07:11:29.717775+00:00",
+      "artifact": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/090-retry0.json",
+        "sha256": "21a3eaf33cbd59c42540c25d9b413a48e507abd4b0331080974b76d5a80da986"
+      }
+    },
+    {
+      "block": 92,
+      "retry": 0,
+      "document_id": "xqojrgta",
+      "mode": "natural",
+      "reasons": [
+        "swap_growth_above256MiB"
+      ],
+      "maximum_observed_swap_growth_bytes": 478863688,
+      "maximum_observed_swap_growth_MiB": 456.6800003051758,
+      "maximum_observed_pressure": 2,
+      "minimum_observed_internal_free_bytes": 19564756992,
+      "trace_samples": 478,
+      "start_utc": "2026-12-01T07:15:02.961344+00:00",
+      "end_utc": "2026-12-01T07:16:56.884519+00:00",
+      "artifact": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/092-retry0.json",
+        "sha256": "a722fb92ac7e0a399bfb283fc5824c906e68f3002853e7ee7671f5e8283f4b91"
+      }
+    },
+    {
+      "block": 95,
+      "retry": 0,
+      "document_id": "zzgensmp",
+      "mode": "natural",
+      "reasons": [
+        "swap_growth_above256MiB"
+      ],
+      "maximum_observed_swap_growth_bytes": 501617786,
+      "maximum_observed_swap_growth_MiB": 478.3799991607666,
+      "maximum_observed_pressure": 2,
+      "minimum_observed_internal_free_bytes": 19542138880,
+      "trace_samples": 713,
+      "start_utc": "2026-12-01T07:21:54.906989+00:00",
+      "end_utc": "2026-12-01T07:24:56.131495+00:00",
+      "artifact": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/095-retry0.json",
+        "sha256": "2f6f70fc845cad03deb8159c4ac642db7e75f7cb654c237a6ec2f2fa7181ebe5"
+      }
+    },
+    {
+      "block": 95,
+      "retry": 1,
+      "document_id": "zzgensmp",
+      "mode": "natural",
+      "reasons": [
+        "swap_growth_above256MiB"
+      ],
+      "maximum_observed_swap_growth_bytes": 633402819,
+      "maximum_observed_swap_growth_MiB": 604.0600004196167,
+      "maximum_observed_pressure": 2,
+      "minimum_observed_internal_free_bytes": 19562807296,
+      "trace_samples": 593,
+      "start_utc": "2026-12-01T07:24:56.253989+00:00",
+      "end_utc": "2026-12-01T07:27:21.481009+00:00",
+      "artifact": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/095-retry1.json",
+        "sha256": "cc92ae543e4d1b21215eecda18a2ba7770cb710ed2f9c0e5d50dabae28cfa075"
+      }
+    }
+  ],
+  "raw_attempts": [
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/000-retry0.json",
+      "sha256": "e6e35b8697fcc7089e885de0f88acf1bcbdf480cb9b76bed2982a3d472c1e52d"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/001-retry0.json",
+      "sha256": "f16915adbb1d4af3cd36f9358bd54a07d68d2254de6b084e31787ea3df3181d9"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/002-retry0.json",
+      "sha256": "16b7520effc18aad330e045515d23806c15eef98d00b6b7c0625d48ef0fd5bc8"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/003-retry0.json",
+      "sha256": "09f3f0d76003e05a15fb749e364caa916c91dfe867a185c91e4ea6c5c9441282"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/004-retry0.json",
+      "sha256": "8b22c45aa1b31eabe4f87217dffa15780986ec3eead8956279b0eefca9a61bcd"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/005-retry0.json",
+      "sha256": "24234fe0f3faab95d24b25bf12a01864382f57eaea166801aa4815c70c5fff05"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/006-retry0.json",
+      "sha256": "6d251d216f83cd771b9a38d4fe83c4f729faed97f512b8925b753779dac3ead2"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/007-retry0.json",
+      "sha256": "e8257d09731a5fd6457160039dd1dc01297e3f82fddb3ab37e1356ec4f7710d0"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/008-retry0.json",
+      "sha256": "c544e170d51512f1ac301c83ea48b1dbeb75147da3b62f6ca1b75da6de7b4e69"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/009-retry0.json",
+      "sha256": "39b4803f6939187322cb04e34c9c30406ab887dc7dc5a7d9179a6310e9ee6645"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/010-retry0.json",
+      "sha256": "6a8cafaab22a1eae45e7bef937d76b301b4c5278ad6c84dde3352900012270b4"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/011-retry0.json",
+      "sha256": "47bb61120c7b918c3f3c0d2ea35e9d59d9c98d509ca947bd438abea79a6eed25"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/012-retry0.json",
+      "sha256": "248ffa27056bdd735a85d204f9bd2df2eeab2f3644e7104603f28acf9f9006aa"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/013-retry0.json",
+      "sha256": "20b087237512dcff9f1b7a198f00e8210a6f726e45b14fdace974630397dbd1a"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/014-retry0.json",
+      "sha256": "e9baa86b4473c3de38b802a5a7423e3e1496d580b00da447cbb105c30b784282"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/015-retry0.json",
+      "sha256": "49c1ac7b6d06f7c5c52c2edfdb0a17198fe6c3beedda32b0fd3e3f12f209540d"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/016-retry0.json",
+      "sha256": "2911723a7f95a33d601bdf6718442b9e5014e9a7a0efa7793056501b1a3277c4"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/017-retry0.json",
+      "sha256": "c9f0063ca894f219fb224bbedffb48957d7f56b655ccddfadbca183df9564c47"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/018-retry0.json",
+      "sha256": "3d8b4bf6dc982f8bec2948d86b7954384f79c8473064ed5349d250ad3637b2fd"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/019-retry0.json",
+      "sha256": "601ee4685c866f3b7b22bdfd19a67997cc31067986a9e583f6ead30fa92aeb9b"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/020-retry0.json",
+      "sha256": "7c6757531cbf300f24914bfac97bceb994b3434c5ba074e582ffc484ce3b5ff4"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/021-retry0.json",
+      "sha256": "321fb699e8335a740a94bacfe4e541a3b290e0961eb7db14ce357791bc56ed35"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/022-retry0.json",
+      "sha256": "fe4f5b278396ef5614f536c2a094b6f1ada3c1ae88579a00647bf57e4cc01c61"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/023-retry0.json",
+      "sha256": "23d79ddf4a058a0440361040ac5a3a7ecb50f7f182d8106f71cc796320c9b8a4"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/024-retry0.json",
+      "sha256": "c634800e7b1544a0422a42d85286f4a848c246a83a9cb0ce141b3d7495afe2f3"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/025-retry0.json",
+      "sha256": "8b2ecc77db689612df015b4c5da49d116b1a4229b3014b975351778be6fd82af"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/026-retry0.json",
+      "sha256": "cc7d1af4f0c21954d963d51ddf334918b14710ce81b70dde48ec80f64a56ab5d"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/027-retry0.json",
+      "sha256": "97e677881ebfa5cb56ca327246271cdd5066044dcb12c7a2b8eab89b8b441185"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/028-retry0.json",
+      "sha256": "383835128798427d7c4d7d3419c8a39f3349e67517493d8c9fc529c7f9f58740"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/029-retry0.json",
+      "sha256": "9155996f1c354aa3485c0532d086b52a11bb3a74efe399268ec3e526ea6c8b9f"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/030-retry0.json",
+      "sha256": "9cf8403946d83fb3f7ff9fad798ac2dbf6a9aa9bb7e0fcc9784d8f855c780961"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/031-retry0.json",
+      "sha256": "f087a27e703b6881adb0fdd98dbcfcc56e042e0a08319de7d3e0bdb7dde50017"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/064-retry0.json",
+      "sha256": "d54ded8185011a0a48734c6ed9ba60cb518db2de89816816abd2a5c16e2492b4"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/065-retry0.json",
+      "sha256": "911e63b1f4c1f15fe70e7e1d78d3508da81dcf4cee490c1aa196495b44aabf5f"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/066-retry0.json",
+      "sha256": "546f43ed2a10f75504cf7a20f1bc2ce54a8a0d3d15f0615544298023fe2cef0c"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/067-retry0.json",
+      "sha256": "ba39651689f053f56293b9be3c2c761ff00d9dc1eef8226165a296811f7287ae"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/068-retry0.json",
+      "sha256": "19ef22e6e93d533c551c50f94f58f2fd27c049460e6f36dd493a7007e0c5e4f2"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/069-retry0.json",
+      "sha256": "8c22ab4ba7d2625c5f109a4f7373616c7bbb4a3743a780dbbd860f0c990cb988"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/070-retry0.json",
+      "sha256": "805adc6e7cd576e48e4c297df261d2eab5a04ddbf233c349c1c2aaa1333e498f"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/071-retry0.json",
+      "sha256": "ad890af9284f8bd393284a6fcebac7a9cb9335c6d9e1d490230c3a7382eab1fc"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/072-retry0.json",
+      "sha256": "d33244a6f47a20744fa00dac2e8a7542f41bb519f000574da2fc2c8a925b181b"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/073-retry0.json",
+      "sha256": "26ac747b7e697700520746959dc48c6a2cabe5bed4564bed884ef39524adc1c7"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/074-retry0.json",
+      "sha256": "51f39dda1a51223f0fb87e6d5848a8d38c9c4c533b97b999dafc4a650a22b5bf"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/075-retry0.json",
+      "sha256": "dcd51820cf056a5511a346a34909d8cd386d0be9d99e83a775fbf759d26cd3eb"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/076-retry0.json",
+      "sha256": "ceac4acd545e5a78780c331d8b7a0ed5d57ca3cdb541bd60ae756f4a611aeeac"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/077-retry0.json",
+      "sha256": "772688b6d3db14776659fb181fe783cc26250292371eb3e8b05c97724955c62e"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/078-retry0.json",
+      "sha256": "a52cc9d6b7d3d820360ed34fec7f004ebdd8d0b7d57cc89362e65a3c6ef77ffa"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/079-retry0.json",
+      "sha256": "edc3e29d70b3be9d33701ba0ca034e0afa35a3f9ca3f6dd5b1ccec49b8b82ea5"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/080-retry0.json",
+      "sha256": "7e1351909e9aa38addc9704ee81b72929bd59ab432ecd47210f32eb8b839c622"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/080-retry1.json",
+      "sha256": "f53d06656fa5b572e17e7be7d0ab56afb42e0a1c90f0e3576365a369e2a97f79"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/081-retry0.json",
+      "sha256": "a04d8dadf1191cae533fa5a473acd2b47aba0b87c18db845eafb6702637aa3bf"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/082-retry0.json",
+      "sha256": "75c8818ca4559d3e7bc5a976a3130440f4288e3bb779a3678e6670f88af10a43"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/083-retry0.json",
+      "sha256": "87461966f256a7c2d4a5d3d982afac7fe4095c5af002d4473d6f6eb01e6b0a10"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/084-retry0.json",
+      "sha256": "8f151d0bbd0662714166c8e74862ad3c9becad89d7d2b97c38bf5c9f11c7ba3e"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/085-retry0.json",
+      "sha256": "f7ac5f5664ea72831461d39c0f5906ed038df9dc250e32d43e8d16e49dbfcb8c"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/086-retry0.json",
+      "sha256": "35f5bdf6cdf6b3907687131a95961aa8fb7c66f6bde67e497e2f9321a2b465a5"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/087-retry0.json",
+      "sha256": "a05592cd2e673c055d55598f4d5bebe094f9f6911d9cf575784d58d050b70712"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/088-retry0.json",
+      "sha256": "2c822dd1e61a5398e468ddcc385ff65b8dc666175b9c3fbc5bd5235dd03f892b"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/089-retry0.json",
+      "sha256": "b13c11ba6f1e05ba0dc125a495d00982e374cd331d8f117ed46594aedf6124fc"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/090-retry0.json",
+      "sha256": "21a3eaf33cbd59c42540c25d9b413a48e507abd4b0331080974b76d5a80da986"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/090-retry1.json",
+      "sha256": "84920fc992f0c24c1afa7f5cc2a36220b14312c3f33f44c718ac2bcb5d61227a"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/091-retry0.json",
+      "sha256": "99d8c2ef02934d5886b7e1d185dec2c3e5c5c5eb64d0731a40e812348b5bb2d9"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/092-retry0.json",
+      "sha256": "a722fb92ac7e0a399bfb283fc5824c906e68f3002853e7ee7671f5e8283f4b91"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/092-retry1.json",
+      "sha256": "04a572e2bf83a76a11694537b62608fd37aa42429c69c8ca3ef1b9d3bf185653"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/093-retry0.json",
+      "sha256": "2fbf6f9731246e90abe3ffefae66e6cb5f3f17a8762825983120610ceecfe7e2"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/094-retry0.json",
+      "sha256": "beb9ff1e6ec209b829f0f9c64c1f90641d677c31134294db42dc14598035f1e6"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/095-retry0.json",
+      "sha256": "2f6f70fc845cad03deb8159c4ac642db7e75f7cb654c237a6ec2f2fa7181ebe5"
+    },
+    {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/blocks/095-retry1.json",
+      "sha256": "cc92ae543e4d1b21215eecda18a2ba7770cb710ed2f9c0e5d50dabae28cfa075"
+    }
+  ],
+  "limitations": [
+    "No final firstseed cost report/export exists; no aggregate latency, memory, tradeoff or speedup is accepted.",
+    "OS sampler context cannot establish which method or unrelated process caused swap growth.",
+    "256MiB invalidity is maximum observed growth from each whole-block baseline; periodic samples may miss shorter events.",
+    "All observed valid blocks remain evidence of an incomplete failed run and cannot be promoted by dropping the failed document."
+  ],
+  "model_jobs_started_by_reviewer": 0,
+  "protected_test_or_blind_packets_opened": false,
+  "frozen_original_cost_implementation_pins": {
+    "cost.py": {
+      "path": "scripts/baseline_quality_cost/cost.py",
+      "sha256": "af2fece127549337650f73c8631407199078f1ad6252a7b9ce3abb4df96bcd17"
+    },
+    "cost_work.py": {
+      "path": "scripts/baseline_quality_cost/cost_work.py",
+      "sha256": "5e3ba3b670496f4c26bb5580f30c102b1e4bbbe08e112ebf605636001bc4be6d"
+    },
+    "serving.py": {
+      "path": "scripts/baseline_quality_cost/serving.py",
+      "sha256": "95d1251eb3035dbc259a736a5142172de138d2978cedb8d8c9a1807230753d93"
+    },
+    "native_b_only.py": {
+      "path": "scripts/baseline_quality_cost/native_b_only.py",
+      "sha256": "2f0b7afff51ed7811abe7de819e997b249a9828bd1dd30bbf7cef1f50f615d28"
+    },
+    "observed_job.py": {
+      "path": "scripts/baseline_quality_cost/observed_job.py",
+      "sha256": "e29d787e953d7931bc8a6f96ebf9458a588af08cffe05252a5b8be85b11a3f88"
+    },
+    "test_cost_work.py": {
+      "path": "scripts/baseline_quality_cost/test_cost_work.py",
+      "sha256": "0803d84f9b795ebf5baf61bbcdc3036bf640882569daa9bc3a1731b243701883"
+    },
+    "test_serving.py": {
+      "path": "scripts/baseline_quality_cost/test_serving.py",
+      "sha256": "3b6851a0c0b96f5d513f0c5d4d9d4eccf16f00445b380d64e883440762070733"
+    },
+    "locations.py": {
+      "path": "scripts/baseline_quality_cost/locations.py",
+      "sha256": "51ba139736dd681360382819123d2cc2671b48ebaee69ef0e941e7d48d6c4822"
+    }
+  },
+  "unaccepted_warmups": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/jobs/cost-firstseed-part0/v1/warmups.json",
+    "sha256": "7a83a602c63fc8adcb97b0890d43b04efc4301d5e1fa939cc0613c6bbdb9a66d",
+    "scope": "Warmup evidence from failed job; no accepted terminal summary/export auxiliary binding exists"
+  }
+}

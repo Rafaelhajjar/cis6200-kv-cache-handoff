@@ -1,0 +1,40 @@
+# Proposed long-shot experiment. Configuration alone never starts a run.
+seed: 620004
+device: mps
+dtype: float32
+attention: sdpa
+cpu_threads: 4
+cache_dir: models/huggingface
+source:
+  id: Qwen/Qwen3-0.6B
+  revision: c1899de289a04d12100db370d81485cdf75e47ca
+target:
+  id: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+still:
+  width: 512
+  blocks: 2
+  slots: 8
+  heads: 8
+  ff_multiplier: 4
+  output_hidden: 1024
+  token_chunk: 64
+  checkpoint_chunks: true
+data:
+  training_manifest: results/comparisons/20261104-initial-baselines-calibration6144/training-examples.json
+  evaluation_manifest: results/comparisons/20261104-initial-baselines-calibration6144/evaluation-examples.jsonl
+training:
+  steps: 1000
+  cache_warmup_steps: 100
+  checkpoint_every: 50
+  learning_rate: 0.0001
+generation:
+  max_new_tokens: 64
+evaluation:
+  timing_repetitions: 2
+  bootstrap_samples: 2000
+  min_context_benefit: 0.05
+fidelity: >-
+  New STILL-inspired cross-model hidden-state memory, not a reproduction of STILL.
+  One shared source encoder and one Qwen3-1.7B decoder; reuse across receivers is untested.
+  Bounded FineWeb-Edu training and the existing 98 development examples; no final holdout.

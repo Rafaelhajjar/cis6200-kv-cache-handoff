@@ -1,0 +1,55 @@
+# Configuration does not launch an experiment. Coordinator owns the queue.
+seed: 620004
+device: mps
+dtype: float32
+attention: sdpa
+cpu_threads: 4
+cache_dir: models/huggingface
+source:
+  id: Qwen/Qwen3-0.6B
+  revision: c1899de289a04d12100db370d81485cdf75e47ca
+target:
+  id: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+data:
+  training_manifest: results/comparisons/20261104-initial-baselines-calibration6144/training-examples.json
+  evaluation_manifest: results/comparisons/20261104-initial-baselines-calibration6144/evaluation-examples.jsonl
+training:
+  steps: 1000
+  checkpoint_every: 50
+  learning_rate: 0.0001
+generation:
+  max_new_tokens: 64
+evaluation:
+  timing_repetitions: 2
+  bootstrap_samples: 2000
+  min_context_benefit: 0.05
+fidelity: Calibrated reduced receiver-error transport, not a reproduction or established
+  novel method. Training-only native B traces and bounded central finite differences;
+  ordinary A KV only online, no source replay or target prefix attention/MLP. Stable
+  reduced dynamics are an approximation and do not imply native transformer contraction.
+  Adapter budget is not matched to other proposals. Frozen pinned models; 98 development
+  examples only; no final holdout.
+architecture:
+  name: error_transport
+  module: cis6200_llm_research.handoff.architecture_error_transport
+  settings:
+    width: 128
+    rank: 32
+    spatial_rank: 4
+    rho: 0.98
+    correction_scale: 0.05
+    closure_weight: 0.01
+    baseline_weight: 0.01
+    seed: 620001
+    checkpoint_layers: true
+    basis_mode: residual_pca
+calibration:
+  max_rows: 4
+  max_prefix_tokens: 64
+  probes_per_layer: 8
+  relative_step: 0.01
+  ridge: 0.001
+  basis_max_samples: 4096
+  basis_oversampling: 8
+  basis_power_iterations: 1

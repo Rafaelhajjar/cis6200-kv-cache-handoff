@@ -1,0 +1,62 @@
+{
+  "seed": 620028,
+  "device": "mps",
+  "root": "results/autoresearch/20261128-twofact-qa",
+  "synthetic_manifest": "results/autoresearch/20261128-twofact-qa/data/examples.jsonl",
+  "initial_lazy": "results/comparisons/20261124-no-distillation-matched-blocked/checkpoints/routed_lazy_mse.pt",
+  "initial_dense": "results/comparisons/20261124-no-distillation-matched-blocked/checkpoints/dense_mse.pt",
+  "training": {
+    "steps": 720,
+    "learning_rate": 0.0001,
+    "gradient_clip": 1.0,
+    "weight_decay": 0.0,
+    "checkpoint_every": 120,
+    "cpu_cache_bytes": 536870912,
+    "max_wall_seconds": 7200,
+    "primary_checkpoint": "fixed final update; same update count across compared arms",
+    "secondary_checkpoint": "lowest common balanced validation gold-answer CE"
+  },
+  "evaluation": {
+    "max_new_tokens": 64,
+    "capture_per_length": 1
+  },
+  "contract": {
+    "frozen_language_models": true,
+    "distillation": false,
+    "final_holdout_access": false,
+    "local_only": true,
+    "arm_pairing": "same latent (document_id,target_fact_index) QA order and gold tokens; 48 items x15 visits, 5 visits at each length",
+    "cost": "equal answer updates; context compute and parameter counts reported, not matched"
+  },
+  "study": "autoresearch_twofact_supervision_v1",
+  "supervision_change": {
+    "parent_runner": "scripts/run_autoresearch_qa.py",
+    "parent_runner_sha256": "0583b1eb6ac014b14bfdfb1408e7a89ac39c235d0f6875e6886ea094e8f77d9e",
+    "new_runner": "scripts/run_autoresearch_twofact_qa.py",
+    "status_at_preparation": "prepared only; natural baseline training remains the next priority",
+    "factor": "Two distinct code facts per source prefix and both question targets supervised; new disjoint train/validation families. Shared supervision test, not pure optimizer ablation or lazy-specific rescue.",
+    "architecture_and_optimizer": "unchanged current attention math, MSE initialization, LR, AdamW weight decay and global gradient clipping",
+    "original_diagnostic_panel": "remains separate and excluded from all new train/validation data",
+    "planned_arms": [
+      "lazy_mixed",
+      "dense_mixed"
+    ],
+    "planned_tag": "twofact-v1"
+  },
+  "data_identity": {
+    "manifest_sha256": "d3c9f4853e2e9d04ac69b6ed65260ec15ec298e9bb11ddbcb4c646f00bf507ad",
+    "preparation_path": "results/autoresearch/20261128-twofact-qa/data/preparation.json",
+    "preparation_sha256": "8e80afca2bc0d253335dfbfdbe6cc313207c5550a8eaa4941f6bcafb08e18a70",
+    "schedule_path": "results/autoresearch/20261128-twofact-qa/data/schedule-720.json",
+    "schedule_sha256": "5320f8c395f768563632287394dd0f4350117f5d10b2351839e76fcb404b8290",
+    "schedule_seed": 620028,
+    "generation_seed": 62002892,
+    "train_families": 24,
+    "validation_families": 8,
+    "gold_tokens": 9,
+    "initial_sha256": {
+      "lazy": "3693754de92d6ffbd4da681d1fbe567c385fa3bf879242a231a3f807f7fe7acb",
+      "dense": "b0e4271e88fda90755c9e3fae1d7d6876fd8a85ad9770e38e007e9203fa5012f"
+    }
+  }
+}

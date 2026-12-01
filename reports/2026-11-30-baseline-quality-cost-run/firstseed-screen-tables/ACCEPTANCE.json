@@ -1,0 +1,17 @@
+{
+  "status": "firstseed_derived_tables",
+  "source_quality": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/scoring/batch-009/ANALYSIS.json",
+    "sha256": "579ddb313b5c39cde1ce13d0a82dd875cc5ea19a660b75854105a34aa2108f1a"
+  },
+  "bootstrap": {
+    "unit": "document",
+    "draws": 20000,
+    "seed": 62003001
+  },
+  "inference": "Exploratory development conditional on saved systems; no seed/judge/multiplicity/postselection coverage",
+  "QA_points": 26,
+  "selectable_points": 22,
+  "new_model_runs": 0,
+  "human_reviewed": false
+}

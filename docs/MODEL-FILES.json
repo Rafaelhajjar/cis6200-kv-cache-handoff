@@ -1,0 +1,31 @@
+{
+  "dtype": "float32",
+  "device": "mps",
+  "model_directories": {
+    "source": "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source",
+    "target": "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target"
+  },
+  "model_files": {
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9",
+    "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d"
+  },
+  "frozen_model_state_hashes": [
+    "1e2438b4ef681e899762d1926162abfc33e5c13c1e88528b280b61d2c223de59",
+    "78ae77d990060e5717d26afeb66d1140347e2fa4ba338deb3d3e54c414691923"
+  ],
+  "scope": "Original scientific model-file metadata only; no weights bundled. Physical source paths are historical references."
+}

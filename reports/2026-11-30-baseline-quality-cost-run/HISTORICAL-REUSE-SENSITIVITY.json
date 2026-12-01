@@ -1,0 +1,248 @@
+{
+  "status": "qualified_historical_reuse_scope_and_sensitivity",
+  "recorded_at": "2026-12-01T05:04:52.278371+00:00",
+  "independent_reviewer": "full_selection_recheck",
+  "disposition": "Preserve immutable as-run books/analysis/selection under the declared designated cumulative authority. Disclose historical nonreference reappearances and old-record sensitivity; do not choose favorable old/new grades or claim global historical immutability. No scoring policy changed.",
+  "canonical_analysis": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/scoring/batch-009/ANALYSIS.json",
+    "sha256": "579ddb313b5c39cde1ce13d0a82dd875cc5ea19a660b75854105a34aa2108f1a"
+  },
+  "screen_freeze": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/SCREEN-FREEZE.json",
+    "sha256": "a19d259f2eed74c21dce516f1338f66ebddc64e34addc2f2a818fcc5a68abf2b"
+  },
+  "original_seals": [
+    {
+      "path": "reports/2026-11-29-lazy-blind-rater-a/batch-06/gradebook.sealed.json",
+      "sha256": "5619428cd9d555eeaa47a21db7c4b55d0cd7978620f1b34c7c09658ac9900478"
+    },
+    {
+      "path": "reports/2026-11-29-lazy-blind-rater-b/batch-06/gradebook.sealed.json",
+      "sha256": "db59e87bdaea756e3178cef62c8ebc8b3994a9065b0cdc0a6411555966bc612c"
+    }
+  ],
+  "original_packet": {
+    "path": "results/autoresearch/20261129-lazy-accuracy-v1/scoring/batch-06/packet.json",
+    "sha256": "1d2822641c24a95308465e20b913ad8869772f9a1cfc6e75b90e6c10ac61b3f8"
+  },
+  "current_seals": [
+    {
+      "path": "reports/2026-11-30-quality-cost-rater-a/batch-009/gradebook.sealed.json",
+      "sha256": "ca5911332fd5f7b2d235be1f42401246ba1219a581f1a10bc5b72d84adda0a73"
+    },
+    {
+      "path": "reports/2026-11-30-quality-cost-rater-b/batch-009/gradebook.sealed.json",
+      "sha256": "696a78b415fa4bed596f07ac21d81ac05f0506afc6e5470a2430e1c683686696"
+    }
+  ],
+  "designated_prior_records_exact_per_reviewer": 2041,
+  "fixed_reference_records_exact_per_reviewer": 462,
+  "historical_candidates_outside_active_authority": 2,
+  "historical_origin": "lazy_kd@360 in original November29 batch06",
+  "record_comparisons": [
+    {
+      "reviewer": "a",
+      "candidate_id": "c_b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+      "case_id": "fdgigvlv-q2",
+      "current_checkpoint_keys": [
+        "dense_qa-s62002911-b@600"
+      ],
+      "original_record": {
+        "assessable": true,
+        "candidate_id": "c_b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "candidate_sha256": "b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "case_id": "fdgigvlv-q2",
+        "complete": true,
+        "evidence_quotes": [
+          "As of September 1, 2023, local regulation requires that all public works projects undergo a Public Needs & Impact Assessment (PNIA), ensuring that every initiative addresses a genuine need and possesses the potential for positive impact."
+        ],
+        "missing_requirement_ids": [],
+        "requirements_sha256": "1e6e72b11da259874fc55dcfeb4a7b17d4f7c6c45c1cc79b58477b03376ee1fb",
+        "source_sha256": "1f9e7b1ee03885dfa0b71d91cd81504ca4ddddbdb990fffadeea7ef8e896645d",
+        "supported": false,
+        "uncertainty_reason": "",
+        "wrong_or_unsupported_claims": [
+          "PNIA must be conducted before advancing to the planning phase; the source places the assessment discussion within formal planning and does not establish this prior-to-planning sequence."
+        ]
+      },
+      "as_run_record": {
+        "candidate_id": "c_b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "case_id": "fdgigvlv-q2",
+        "source_sha256": "1f9e7b1ee03885dfa0b71d91cd81504ca4ddddbdb990fffadeea7ef8e896645d",
+        "requirements_sha256": "1e6e72b11da259874fc55dcfeb4a7b17d4f7c6c45c1cc79b58477b03376ee1fb",
+        "candidate_sha256": "b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "assessable": true,
+        "complete": true,
+        "supported": true,
+        "missing_requirement_ids": [],
+        "wrong_or_unsupported_claims": [],
+        "evidence_quotes": [
+          "As of September 1, 2023, local regulation requires that all public works projects undergo a Public Needs & Impact Assessment (PNIA), ensuring that every initiative addresses a genuine need and possesses the potential for positive impact."
+        ],
+        "uncertainty_reason": ""
+      }
+    },
+    {
+      "reviewer": "a",
+      "candidate_id": "c_a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+      "case_id": "podyypcw-q5",
+      "current_checkpoint_keys": [
+        "dense_qa-s62002911-b@960"
+      ],
+      "original_record": {
+        "assessable": true,
+        "candidate_id": "c_a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "candidate_sha256": "a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "case_id": "podyypcw-q5",
+        "complete": false,
+        "evidence_quotes": [
+          "focus on long-tail keywords that identify with local searches, so your store shows up when customers are looking for specific products in your area."
+        ],
+        "missing_requirement_ids": [
+          "r1"
+        ],
+        "requirements_sha256": "14fa2a69ae51bf26597993db5f4ae00981e7933fc53e88e4b581691232fefaca",
+        "source_sha256": "1cc769d536650faceaceb58a8b09e5b33c94882d856d82f2ed8ac1046dd9838d",
+        "supported": false,
+        "uncertainty_reason": "",
+        "wrong_or_unsupported_claims": [
+          "Anthony Hughes advises SSL certificates and PCI compliance; the source attributes that security advice to Maria Lopez."
+        ]
+      },
+      "as_run_record": {
+        "candidate_id": "c_a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "case_id": "podyypcw-q5",
+        "source_sha256": "1cc769d536650faceaceb58a8b09e5b33c94882d856d82f2ed8ac1046dd9838d",
+        "requirements_sha256": "14fa2a69ae51bf26597993db5f4ae00981e7933fc53e88e4b581691232fefaca",
+        "candidate_sha256": "a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "assessable": true,
+        "complete": false,
+        "supported": false,
+        "missing_requirement_ids": [
+          "r1"
+        ],
+        "wrong_or_unsupported_claims": [
+          "SSL certificates and PCI compliance are Maria Lopez\u2019s security advice, not Anthony Hughes\u2019s SEO technique."
+        ],
+        "evidence_quotes": [
+          "focus on long-tail keywords that identify with local searches, so your store shows up when customers are looking for specific products in your area."
+        ],
+        "uncertainty_reason": ""
+      }
+    },
+    {
+      "reviewer": "b",
+      "candidate_id": "c_b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+      "case_id": "fdgigvlv-q2",
+      "current_checkpoint_keys": [
+        "dense_qa-s62002911-b@600"
+      ],
+      "original_record": {
+        "assessable": true,
+        "candidate_id": "c_b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "candidate_sha256": "b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "case_id": "fdgigvlv-q2",
+        "complete": true,
+        "evidence_quotes": [
+          "As of September 1, 2023, local regulation requires that all public works projects undergo a Public Needs & Impact Assessment (PNIA), ensuring that every initiative addresses a genuine need and possesses the potential for positive impact."
+        ],
+        "missing_requirement_ids": [],
+        "requirements_sha256": "1e6e72b11da259874fc55dcfeb4a7b17d4f7c6c45c1cc79b58477b03376ee1fb",
+        "source_sha256": "1f9e7b1ee03885dfa0b71d91cd81504ca4ddddbdb990fffadeea7ef8e896645d",
+        "supported": false,
+        "uncertainty_reason": "",
+        "wrong_or_unsupported_claims": [
+          "The source requires PNIA but does not establish that it must occur before advancing to formal planning; it introduces the requirement in the planning discussion."
+        ]
+      },
+      "as_run_record": {
+        "candidate_id": "c_b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "case_id": "fdgigvlv-q2",
+        "source_sha256": "1f9e7b1ee03885dfa0b71d91cd81504ca4ddddbdb990fffadeea7ef8e896645d",
+        "requirements_sha256": "1e6e72b11da259874fc55dcfeb4a7b17d4f7c6c45c1cc79b58477b03376ee1fb",
+        "candidate_sha256": "b542060213f8ec5c415945b4f7e9f2e654c00b5a1402ed1d94cd69cf6e9c28a4",
+        "assessable": true,
+        "complete": true,
+        "supported": true,
+        "missing_requirement_ids": [],
+        "wrong_or_unsupported_claims": [],
+        "evidence_quotes": [
+          "As of September 1, 2023, local regulation requires that all public works projects undergo a Public Needs & Impact Assessment (PNIA), ensuring that every initiative addresses a genuine need and possesses the potential for positive impact."
+        ],
+        "uncertainty_reason": ""
+      }
+    },
+    {
+      "reviewer": "b",
+      "candidate_id": "c_a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+      "case_id": "podyypcw-q5",
+      "current_checkpoint_keys": [
+        "dense_qa-s62002911-b@960"
+      ],
+      "original_record": {
+        "assessable": true,
+        "candidate_id": "c_a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "candidate_sha256": "a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "case_id": "podyypcw-q5",
+        "complete": false,
+        "evidence_quotes": [
+          "focus on long-tail keywords that identify with local searches, so your store shows up when customers are looking for specific products in your area."
+        ],
+        "missing_requirement_ids": [
+          "r1"
+        ],
+        "requirements_sha256": "14fa2a69ae51bf26597993db5f4ae00981e7933fc53e88e4b581691232fefaca",
+        "source_sha256": "1cc769d536650faceaceb58a8b09e5b33c94882d856d82f2ed8ac1046dd9838d",
+        "supported": false,
+        "uncertainty_reason": "",
+        "wrong_or_unsupported_claims": [
+          "SSL certificates and PCI compliance are Maria Lopez's security advice, not Anthony Hughes's local SEO technique."
+        ]
+      },
+      "as_run_record": {
+        "candidate_id": "c_a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "case_id": "podyypcw-q5",
+        "source_sha256": "1cc769d536650faceaceb58a8b09e5b33c94882d856d82f2ed8ac1046dd9838d",
+        "requirements_sha256": "14fa2a69ae51bf26597993db5f4ae00981e7933fc53e88e4b581691232fefaca",
+        "candidate_sha256": "a64daac02cca15776d2ac4203bf2ba5ad67b16e81d14ba5f0a3495b5c4482d8b",
+        "assessable": true,
+        "complete": false,
+        "supported": false,
+        "missing_requirement_ids": [
+          "r1"
+        ],
+        "wrong_or_unsupported_claims": [
+          "SSL and PCI compliance are Maria Lopez's security advice, not Anthony Hughes's SEO technique."
+        ],
+        "evidence_quotes": [
+          "focus on long-tail keywords that identify with local searches, so your store shows up when customers are looking for specific products in your area."
+        ],
+        "uncertainty_reason": ""
+      }
+    }
+  ],
+  "counterfactual_old_record_changes": [
+    {
+      "checkpoint_key": "dense_qa-s62002911-b@600",
+      "canonical_exact_QA": [
+        1087,
+        1920
+      ],
+      "sensitivity_exact_QA": [
+        1067,
+        1920
+      ],
+      "canonical_accepted_questions": 76,
+      "sensitivity_accepted_questions": 75,
+      "canonical_wrong_claim_questions": 24,
+      "sensitivity_wrong_claim_questions": 25
+    }
+  ],
+  "all_five_choices_identical_under_sensitivity": true,
+  "selected_system_QA_unchanged_under_sensitivity": true,
+  "replica_horizons_unchanged": true,
+  "canonical_artifacts_changed": false,
+  "new_model_runs": 0,
+  "new_semantic_judgments": 0,
+  "interpretation": "Observed repeated-judgment variation; no adjudication of which record is correct. Primary document intervals do not cover judge uncertainty; human validation pending."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "source_values_and_visual_readback_passed",
+  "quality": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/scoring/batch-009/ANALYSIS.json",
+    "sha256": "579ddb313b5c39cde1ce13d0a82dd875cc5ea19a660b75854105a34aa2108f1a"
+  },
+  "participants": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/FIRSTSEED-PARTICIPANTS.json",
+    "sha256": "2647e2dc452d0824bf98ef9f710fb587a56c66d29925b86b9410ba2ee9c4ea5b"
+  },
+  "svg": {
+    "path": "reports/2026-11-30-baseline-quality-cost-run/firstseed-selected-quality.svg",
+    "sha256": "b20dc9ca9cb7a05e0caadf40c534b05277677d9eb590447cafd9f7bf9b2f8a90"
+  },
+  "png": {
+    "path": "reports/2026-11-30-baseline-quality-cost-run/firstseed-selected-quality.png",
+    "sha256": "80007f72633b3b056e10310e9c6a3ecec30a0719a9c61c93d2e3f53f3dd3fe89"
+  },
+  "rows": 11,
+  "dimensions": [
+    1100,
+    488
+  ],
+  "visual_check": "All labels, values, bounds and axes readable with no clipping; both zero-score CFM rows retained",
+  "scope": "Development-selected, model-judged; document-bootstrap uncertainty conditional on saved systems; not seed/judge or post-selection coverage"
+}

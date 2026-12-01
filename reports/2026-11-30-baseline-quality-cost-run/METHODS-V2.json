@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "frozen_at": "2026-11-30T21:54:34.090691+00:00",
+  "incumbent": "fixed lazyKD720; no retraining; historical tuning advantage retained and disclosed",
+  "data": {
+    "train_questions": 998,
+    "train_documents": 256,
+    "dev_questions": 135,
+    "dev_documents": 32,
+    "feature_positions_per_document": 512,
+    "feature_precision": "FP32 exact captured tensors",
+    "all_training_seeds": [
+      62002911,
+      62003012,
+      62003013
+    ]
+  },
+  "methods": {
+    "kv_lingo": {
+      "label": "KV-Lingo-style shared-QA adaptation",
+      "architecture": "Same-layer, same-head, bias-free linear raw-pre-k_norm K and V maps; target key norm then RoPE",
+      "initialization": "Paired raw-K/V headwise pseudoinverse on shared256 training docs",
+      "warmup_lr": 0.001,
+      "main_lr_grid": [
+        0.0003,
+        0.001
+      ],
+      "objective_both_phases": "NativeB forward KL only, T=1, gold answer+EOS conditioning",
+      "lr_schedule": "Per-phase5pct linear warmup then cosine to0; no weight decay"
+    },
+    "dense_qa": {
+      "label": "Dense-QA adaptation",
+      "architecture": "Same-layer full-head affine post-k_norm/pre-RoPE K and V map",
+      "initialization": "Centered affine ridge penalty.01 on SUM squared residuals; shared256 training docs",
+      "warmup_lr": 0.0001,
+      "main_lr_grid": [
+        3e-05,
+        0.0001
+      ],
+      "warmup_objective": "GoldCE",
+      "main_objective": "GoldCE+.1 nativeB forwardKL,T1",
+      "lr_schedule": "Constant within phase"
+    },
+    "cachelink": {
+      "label": "CacheLink-QA adaptation",
+      "architecture": "Frozen full-head multi-layer CFM k8 base; K/V GELU stems256, fusion512, zero-initialized K/V residual heads",
+      "initialization": "Shared256 CFM k8 fit; seed-specific residual stems/fusion, zero residual outputs",
+      "warmup_lr": 0.0001,
+      "main_lr_grid": [
+        3e-05,
+        0.0001
+      ],
+      "warmup_objective": "GoldCE",
+      "main_objective": "GoldCE+.1 nativeB forwardKL,T1",
+      "lr_schedule": "Constant within phase",
+      "training_memory": "Non-reentrant per-layer activation recomputation; tested exact loss/gradient parity; ordinary inference architecture"
+    },
+    "cfm": {
+      "widths": [
+        2,
+        8
+      ],
+      "architecture": "Full-head affine ridge; training-only matched-head K/V R2 selected source layers; same shared256 doc positions"
+    },
+    "cachebridge": {
+      "widths": [
+        2,
+        8
+      ],
+      "architecture": "Head-local affine ridge on same selected layers, then actual layer-ordered constrained V-readout calibration with fixed K",
+      "readout_panel": "24 training documents with4Qs each, source-only seed62003031 selection",
+      "energy_bound": "1pct paired-fit V residual energy, actual roundedFP32 coefficients; native stabilized source metric"
+    }
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "batch_questions": 1,
+    "gradient_clip_l2": 1.0,
+    "weight_decay": 0.0,
+    "foreach": false,
+    "model_parameters": "A/B immutable, gradient only through mapper; CacheLink base frozen",
+    "teacher": "nativeB same prefix/suffix and saved gold history; teacher probabilities detached",
+    "warmup_updates": 240,
+    "main_updates": 720,
+    "phase_boundary_optimizer": "Reset, matching incumbent",
+    "warmup_sharing": "One240-step warmup per family/seed, reused across that seed mainLR trials",
+    "first_seed_schedule": "Exact incumbent old240+main720 saved IDs",
+    "replicas": "Two additional seed schedules frozen before training; selected firstseed recipe only",
+    "checkpoint_steps": [
+      0,
+      240,
+      600,
+      960
+    ],
+    "teacher_accounting": "Per-step calls, input positions, cache hits and synchronized teacher/source wall including CPU copies, separately from total wall"
+  },
+  "selection": {
+    "metric": "Two independent source-grounded reviewers both assessable+complete+supported; equalQ within doc thenequaldoc; model-judged humanpending",
+    "ties": [
+      "earlier cumulative checkpoint",
+      "lexical configuration ID"
+    ],
+    "best_seed_selection": false,
+    "test_payload": "Sealed until recipes/checkpoints/analysis frozen; no training or tuning access",
+    "replica_horizon": "Main360 or720 frozen to firstseed winner; optimizer schedule remains original720. Warmup/init winners require no extra main training."
+  },
+  "budget": {
+    "max_firstseed_main_trials_per_family": 2,
+    "max_replica_main_trials_per_family": 2,
+    "max_gradient_trajectories": 12,
+    "max_selected_sgd_updates_upper_bound": 11520,
+    "shared_warmup_actual_upper_bound": 10800,
+    "throwaway_pilot_updates": "3 completed plus up to4 source-only longest-context mechanical steps; all discarded",
+    "deadline_utc": "2026-12-02T09:20:49.286445+00:00"
+  },
+  "cost": {
+    "panel": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/control/COST-PANEL.json",
+      "sha256": "a523f95f7fa2c57fdb27ff48a525cc05d1bbdd2048a424f9b030439626555fd2"
+    },
+    "switch": "AlreadyA ordinary/raw/prepared starting states separated; mappings charged once/document; switching to first token",
+    "decode": "Sequential one-token full-vocabulary forwards with fixed history; equal history and context; N1/N4 question reuse",
+    "native_b": "Document prefill reusable in both controlled and prepared comparison",
+    "memory": "Logical unique tensors plus observed allocator snapshots separately; no compression claim for retained source cache"
+  },
+  "declarations": "Method-specific native objectives retained; same corpus/exposure rather than falsely identical losses or original-paper reproduction; historical incumbent advantages are not erased.",
+  "resource_pilot_extrema": [
+    "maximum prefix",
+    "maximum continuation",
+    "maximum total context",
+    "maximum q*(prefix+q)"
+  ]
+}

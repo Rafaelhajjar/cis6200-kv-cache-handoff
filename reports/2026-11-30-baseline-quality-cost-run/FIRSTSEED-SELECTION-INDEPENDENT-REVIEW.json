@@ -1,0 +1,65 @@
+{
+  "status": "qualified_independent_selection_pass",
+  "reviewer": "full_selection_recheck",
+  "analysis": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/scoring/batch-009/ANALYSIS.json",
+    "sha256": "579ddb313b5c39cde1ce13d0a82dd875cc5ea19a660b75854105a34aa2108f1a"
+  },
+  "screen_freeze": {
+    "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/SCREEN-FREEZE.json",
+    "sha256": "a19d259f2eed74c21dce516f1338f66ebddc64e34addc2f2a818fcc5a68abf2b"
+  },
+  "family_selections": {
+    "kv_lingo": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/kv_lingo.json",
+      "sha256": "5a7705f770945a01763c028a69d60ecbf7f2919fd007c24ff6999e6fb678ddf4"
+    },
+    "dense_qa": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/dense_qa.json",
+      "sha256": "1fc51c73edd24ef5929194922abc8dfcc4c8125f80182a7d2830fa2aa6aad3fb"
+    },
+    "cachelink": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/cachelink.json",
+      "sha256": "53f814bd4438a516bed2684f20b4b1b441b0e5b406d53dcce7bfc255f33dfc0f"
+    },
+    "cfm": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/cfm.json",
+      "sha256": "b5b07b39bc26b60de65c36046f3e9083c9b2615de9e953b01d81890d759ae9ef"
+    },
+    "cachebridge": {
+      "path": "results/comparisons/20261130-baseline-quality-cost-v1/selections/cachebridge.json",
+      "sha256": "0dfd7ed6b688a1714750c03cb6d7cf39160f3133567ae1117a11c4b6ed658e4a"
+    }
+  },
+  "selected_checkpoint_keys": {
+    "kv_lingo": "kv_lingo-s62002911-a@600",
+    "dense_qa": "dense_qa-s62002911-a@600",
+    "cachelink": "cachelink-s62002911-a@960",
+    "cfm": "cfm2@0",
+    "cachebridge": "cachebridge8@0"
+  },
+  "replica_horizons": {
+    "kv_lingo": [
+      240,
+      360
+    ],
+    "dense_qa": [
+      240,
+      360
+    ],
+    "cachelink": [
+      240,
+      720
+    ]
+  },
+  "optimizer_main_schedule_horizon": 720,
+  "arithmetic_and_tie_rule_passed": true,
+  "designated_authority_and_fixed_reference_reuse_exact": true,
+  "historical_reuse_scope_supplement": {
+    "path": "reports/2026-11-30-baseline-quality-cost-run/HISTORICAL-REUSE-SENSITIVITY.json",
+    "sha256": "b874aa02bb054c0f530c72c6dc47fe624533e4a4c3e0feeafc85fe275058a925"
+  },
+  "qualified_disposition_accepted": true,
+  "new_model_jobs": 0,
+  "human_reviewed": false
+}

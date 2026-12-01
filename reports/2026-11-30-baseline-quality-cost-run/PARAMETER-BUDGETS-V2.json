@@ -1,0 +1,142 @@
+{
+  "status": "metadata_parameter_budgets",
+  "adapters": [
+    {
+      "method": "headwise_KL",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/initial-kv_lingo/step-000000.json",
+        "sha256": "2fc4b45e61d4be425e406242aefd6a74c39e780be56d1cf659ac3c7176e1229a"
+      },
+      "parameter_elements": 7340032,
+      "frozen_fitted_base_parameter_elements": 0,
+      "non_base_interface_parameter_elements": 7340032,
+      "parameter_storage_bytes": 29360128,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "dense_QA",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/initial-dense_qa/step-000000.json",
+        "sha256": "66eb24eab0beb848d5702c5afa16cc15d88c4aed01e48ca15b19719c18db72bc"
+      },
+      "parameter_elements": 58777600,
+      "frozen_fitted_base_parameter_elements": 0,
+      "non_base_interface_parameter_elements": 58777600,
+      "parameter_storage_bytes": 235110400,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "CFM2",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/initial-cfm2/step-000000.json",
+        "sha256": "f233c808d2d6a2d6e4df2199cc2dd29fbe1ab46aa2b2f50d699c09f5715af5e8"
+      },
+      "parameter_elements": 117497856,
+      "frozen_fitted_base_parameter_elements": 0,
+      "non_base_interface_parameter_elements": 117497856,
+      "parameter_storage_bytes": 469991424,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "CFM8",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/initial-cfm8/step-000000.json",
+        "sha256": "ac561119e2631c20a59f094a663a7dda91b865479f1493936557e5492ee7b1df"
+      },
+      "parameter_elements": 469819392,
+      "frozen_fitted_base_parameter_elements": 0,
+      "non_base_interface_parameter_elements": 469819392,
+      "parameter_storage_bytes": 1879277568,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "CacheBridge2",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/cachebridge2/step-000000.json",
+        "sha256": "ef8a1afdda9d8c131509ff6248beae1c9b9d11ce569c3c57dc45c6e12fa1f513"
+      },
+      "parameter_elements": 14737408,
+      "frozen_fitted_base_parameter_elements": 0,
+      "non_base_interface_parameter_elements": 14737408,
+      "parameter_storage_bytes": 58949632,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "CacheBridge8",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/cachebridge8/step-000000.json",
+        "sha256": "18a336f8361daba3a76bfe06b37e472db84916e9317f5a59b2d1ece69dfb314d"
+      },
+      "parameter_elements": 58777600,
+      "frozen_fitted_base_parameter_elements": 0,
+      "non_base_interface_parameter_elements": 58777600,
+      "parameter_storage_bytes": 235110400,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "CacheLink_QA",
+      "checkpoint_descriptor": {
+        "path": "results/comparisons/20261130-baseline-quality-cost-v1/checkpoints/cachelink-s62002911-warm/step-000240.json",
+        "sha256": "8f80590860f51058b368ececb288955efd612aaa1918504c172ca3ab320f6099"
+      },
+      "parameter_elements": 623988736,
+      "frozen_fitted_base_parameter_elements": 469819392,
+      "non_base_interface_parameter_elements": 154169344,
+      "parameter_storage_bytes": 2495954944,
+      "registered_buffer_bytes": 0,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    },
+    {
+      "method": "fixed_lazy_architecture",
+      "parameter_elements": 29819776,
+      "parameter_storage_bytes": 119279104,
+      "registered_buffer_bytes": 7392,
+      "constructed_device": "meta",
+      "actual_weight_payload_read": false
+    }
+  ],
+  "native_serialized_weights": [
+    {
+      "role": "source",
+      "serialized_tensor_elements": 751632384,
+      "files": [
+        "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/source/model.safetensors"
+      ],
+      "scope": "Safetensors shape headers only; every serialized tensor slot counted, including separately stored embedding/lm_head copies; not unique runtime parameter storage; runtime buffers separate"
+    },
+    {
+      "role": "target",
+      "serialized_tensor_elements": 2031739904,
+      "files": [
+        "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/model-00001-of-00002.safetensors",
+        "results/comparisons/20261104-initial-baselines-calibration6144/input-snapshot/models/target/model-00002-of-00002.safetensors"
+      ],
+      "scope": "Safetensors shape headers only; every serialized tensor slot counted, including separately stored embedding/lm_head copies; not unique runtime parameter storage; runtime buffers separate"
+    }
+  ],
+  "model_config": {
+    "path": "results/comparisons/20261130-legacy-baselines-same135/control-v2/RUNNER-CONFIG.json",
+    "sha256": "b449e4c5773ecb0ce82c1642dec98f33c37a80d165905bc76987c0e2c0f68780"
+  },
+  "code": {
+    "path": "scripts/baseline_quality_cost/parameter_budgets.py",
+    "sha256": "5ad3b3ccf6cbe31764f7a0559c4296080950af12c36391fd711fcb443755cbb5"
+  },
+  "language_models_loaded": false,
+  "model_forwards": 0,
+  "MPS_operations": 0,
+  "interpretation": "Closed-form coefficients count as fitted parameters, not SGD updates. CacheLink base frozen during SGD; buffers and full process memory remain separate."
+}
